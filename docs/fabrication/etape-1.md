@@ -7,25 +7,13 @@ nav_order: 1
 
 # Étape 1 : préparation des pièces
 
-{: .a_modifier }
-> Page d'exemple : dupliquez-la pour chaque étape, renommez-la et changez `nav_order`.
+Une fois les fichiers des différentes pièces fournis, nous avons lancé leur impression 3D. Nous avons porté une attention particulière au positionnement de certaines pièces sur le plateau d’impression. En les orientant correctement, notamment avec des angles adaptés d’environ 45°, nous avons pu éviter totalement l’utilisation de supports pour la piece du dessous. Cela nous a permis de réduire le temps d’impression et d’éviter une consommation excessive de plastique. Nous avons également vérifié les paramètres d’impression avant chaque lancement afin de nous assurer du bon déroulement du processus.
 
-## Matériel
+Une fois toutes les impressions terminées, nous avons récupéré les différentes pièces et réalisé un contrôle visuel de celles-ci. Les pièces étaient en bon état, sans défauts majeurs ni problèmes d’impression. Les surfaces étaient propres et les dimensions conformes à ce qui était attendu. Après avoir retiré les éventuels supports restants et nettoyé les pièces, celles-ci étaient prêtes à être assemblées pour la suite du projet.
 
-- Pièces imprimées en 3D (voir les fichiers dans le repo)
-- Plaque de contreplaqué 3 mm découpée au laser
-- Tournevis, pince, fer à souder
 
-## Procédure
-
-1. **Ébavurer** les pièces imprimées.
-2. **Vérifier** les dimensions critiques au pied à coulisse.
-3. **Poncer** les chants de la découpe laser si nécessaire.
-
-{: .a_modifier }
-> Ajoutez une photo par action importante : placez-la dans `docs/assets/images/` et
-> insérez-la avec `![Description](../assets/images/ma-photo.jpg)` (moins de **2 Mo** par image).
-
-## Points d'attention
-
-- Portez les équipements de protection adaptés à chaque machine.
+![alt text](image-2.png)
+![alt text](image-1.png)
+![alt text](image-3.png)
+![alt text](image-6.png)
+![alt text](image-7.png)
