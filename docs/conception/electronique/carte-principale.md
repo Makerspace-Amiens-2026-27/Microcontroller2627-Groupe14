@@ -8,17 +8,15 @@ nav_order: 1
 
 # Carte principale
 
-{: .a_modifier }
-> Page d'exemple pour **une** carte électronique : dupliquez-la pour chaque carte
-> ou module et renommez-la.
-
 ## Rôle
 
 Que fait cette carte ? À quoi est-elle reliée ?
 
 ## Schéma
 
-{% include kicad.html src="assets/kicad/Otto-ESP32-XIAO-REFEREE.kicad_sch" %}
+![alt text](image.png)
+![alt text](image-1.png)
+
 
 ## PCB
 

@@ -7,9 +7,6 @@ nav_order: 2
 
 # Étape 2 : assemblage
 
-{: .a_modifier }
-> Page d'exemple : dupliquez-la pour chaque étape, renommez-la et changez `nav_order`.
-
 ## Procédure
 
 1. **Organiser** tous les composants préparés à l'[étape 1](etape-1.md).
